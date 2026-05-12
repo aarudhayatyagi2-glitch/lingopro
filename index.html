@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LingoPro AI | Global Luxury Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <div class="premium-wrapper">
+        <header class="luxury-header">
+            <div class="ai-chip"><span>STABLE DIFFUSION 4.0</span></div>
+            <h1>Lingo<span>Pro</span></h1>
+            <p>Elevating mundane vocabulary into high-status linguistics.</p>
+        </header>
+
+        <div class="search-container">
+            <div class="input-glow-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="userInput" placeholder="Search any basic word..." onkeyup="checkEnter(event)">
+            </div>
+            <button class="glow-btn" onclick="transform()">TRANSFORM</button>
+        </div>
+
+        <div id="result-container" class="hide">
+            <div class="luxury-card">
+                <div class="comparison-row">
+                    <div class="word-group">
+                        <label>ORIGIN</label>
+                        <h2 id="simple-txt">---</h2>
+                    </div>
+                    <div class="bridge">
+                        <div class="line"></div>
+                        <i class="fas fa-microchip"></i>
+                        <div class="line"></div>
+                    </div>
+                    <div class="word-group">
+                        <label>SOPHISTICATED</label>
+                        <h2 id="adv-txt" class="gradient-text">---</h2>
+                    </div>
+                </div>
+
+                <div class="insight-grid">
+                    <div class="insight-item">
+                        <i class="fas fa-brain"></i>
+                        <div>
+                            <strong>Linguistic Nuance</strong>
+                            <p id="meaning-txt">---</p>
+                        </div>
+                    </div>
+                    <div class="insight-item">
+                        <i class="fas fa-feather-pointed"></i>
+                        <div>
+                            <strong>High-Status Usage</strong>
+                            <p id="usage-txt">---</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="luxury-footer">
+            <span>CURATED SUGGESTIONS:</span>
+            <div class="pill-group">
+                <span onclick="quick('Beautiful')">Beautiful</span>
+                <span onclick="quick('Happy')">Happy</span>
+                <span onclick="quick('Smart')">Smart</span>
+                <span onclick="quick('Call')">Call</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
